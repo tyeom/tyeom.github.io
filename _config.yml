@@ -36,7 +36,7 @@ timezone: Asia/Seoul # see https://en.wikipedia.org/wiki/List_of_tz_database_tim
 author:
   type      : # "person" (default), "organization"
   name      : 태영
-  url       : https://tyeom.github.io
+  url       : https://blog.arong.info
   avatar    : # path or url of avatar image (square)
   bio       : 윈도우 / 웹 / 모바일 풀 스택 개발자 이며, 현재 닷넷 개발자로 현직 활동 하고 있습니다.
   email     :
